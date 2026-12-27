@@ -1,28 +1,21 @@
-# author: @raj-ch017
-
 """
+
 Exercise 6: Tax and Tip
 
-The program that you create for this exercise will begin by reading the cost 
-of a meal ordered at a restaurant from the user. Then your program will compute
-the tax and tip for the meal.
-Use your local tax rate when computing the amount of tax owing. Compute the tip as
-18% of the meal amount (without the tax).
-The output from your program should include the tax amount, the tip amount, and the 
-grand total for the meal, including both the tax and the tip.
-Format the output so that all of the values are displayed using two decimal places.
+Read the price of a restaurant meal and calculate the tax and tip. Use the tax rate
+where you live. The tip is 18% of the meal price, not counting the tax. Print the tax,
+the tip, and the grand total (meal, tax, and tip together). Write each one as an amount of
+money: a dollar sign, two decimal places, and commas in large values.
+
 """
 
 cost_meal = float(input("Enter the cost of your meal: "))
-cost_tip = round((18*cost_meal) / 100,2)
-print("The tip amount is ${}".format(cost_tip))
+cost_tip = round((18 * cost_meal) / 100, 2)
+print(f"The tip amount is ${cost_tip:,.2f}")
 
-cost_mealtip = cost_meal + cost_tip
+tax_charge = round((9 * cost_meal) / 100, 2)
+print(f"The tax amount is ${tax_charge:,.2f}")
 
-tax_charge = round((9*cost_mealtip) / 100,2)
-print("The tax charged on your meal including tip is ${}".format(tax_charge))
-
-total_cost = cost_mealtip + tax_charge
-print("Grand Total is ${}".format(total_cost))
-
+total_cost = cost_meal + cost_tip + tax_charge
+print(f"Grand Total is ${total_cost:,.2f}")
 

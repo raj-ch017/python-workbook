@@ -1,11 +1,16 @@
-The exercises in this chapter are designed to help you develop your analysis skills by
-providing you with the opportunity to practice breaking small problems down into
-sequences of steps. In addition, completing these exercises will help you become
-familiar with Python’s syntax. To complete each exercise you should expect to use
-some or all of these Python features:
+# Chapter 1: Introduction to Programming
 
-- Generate output with print statements
-- Read input, including casting that input to the appropriate type
-- Perform calculations involving integers and floating point numbers using Python operators like +, -, *, /, //, %, and **
-- Call functions residing in the math module
-- Control how output is displayed using format specifiers
+Solutions to Exercises 1 to 37 of *The Python Workbook* (third edition).
+
+## Topics
+
+These exercises use the following concepts:
+
+- storing values in variables and working with them
+- reading input from the user, and converting it with `int()` and `float()`
+- the operators `+`, `-`, `*`, `/`, `//`, `%` and `**`
+- calling built-in functions, such as `min()`, `max()` and `round()`
+- using functions from the `math` module
+- showing results with `print()`, and using format strings to control how they look
+
+The [Chapter 1 notebook](../../notebooks/ch01_introduction.ipynb) shows each solution with an example run, and a few of them rewritten the way I would do it in 2026.
