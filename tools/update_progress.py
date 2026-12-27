@@ -12,18 +12,18 @@ START, END = "<!-- progress:start -->", "<!-- progress:end -->"
 BAR_WIDTH = 20
 
 # Files that exist but don't solve the exercise yet. Remove a number once done.
-UNFINISHED = {130}
+UNFINISHED = {155}
 
-# Folder, title, first and last exercise (first edition numbering)
+# Folder, title, first and last exercise (third edition numbering)
 CHAPTERS = [
-    ("ch01_introduction", "Introduction to Programming", 1, 33),
-    ("ch02_if_statements", "If Statements", 34, 60),
-    ("ch03_loops", "Loops", 61, 80),
-    ("ch04_functions", "Functions", 81, 103),
-    ("ch05_lists", "Lists", 104, 127),
-    ("ch06_dictionaries", "Dictionaries", 128, 140),
-    ("ch07_files_exceptions", "Files and Exceptions", 141, 163),
-    ("ch08_recursion", "Recursion", 164, 174),
+    ("ch01_introduction", "Introduction to Programming", 1, 37),
+    ("ch02_if_statements", "If Statements", 38, 68),
+    ("ch03_loops", "Loops", 69, 94),
+    ("ch04_functions", "Functions", 95, 122),
+    ("ch05_lists", "Lists", 123, 152),
+    ("ch06_dictionaries", "Dictionaries", 153, 169),
+    ("ch07_files_exceptions", "Files and Exceptions", 170, 195),
+    ("ch08_recursion", "Recursion", 196, 212),
 ]
 
 

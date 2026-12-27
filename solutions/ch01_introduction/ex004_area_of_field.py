@@ -1,17 +1,16 @@
-# author: @raj-ch017
-
 """
+
 Exercise 4: Area of a Field
 
-Create a program that reads the length and width a farmer's field 
-from the user in feet.
-Display the area of the field in acres.
+A farmer measures a field in feet. Read its length and width, and print its area in
+acres. One acre is 43,560 square feet.
+
 """
 
-in_length = float(input("Enter the length of the field (in ft): "))
-in_width = float(input("Enter the width of the field (in ft): "))
+length_ft = float(input("Enter the length of the field (in ft): "))
+width_ft = float(input("Enter the width of the field (in ft): "))
 
-area_ft = in_length * in_width # calculated in feet
+area_ft = length_ft * width_ft # calculated in feet
 
 # 1 acre = 43560 square feet
 
