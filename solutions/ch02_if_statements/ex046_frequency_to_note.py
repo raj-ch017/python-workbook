@@ -1,57 +1,48 @@
-# author: @raj-ch017
-
 """
+
 Exercise 46: Frequency to Note
 
-In the previous question, you converted from note name to frequency.
-In this question, you will write a program that reversed that 
-process. Begin by reading a frequency from the user. If the 
-frequency is within one Hertz of a value listed in the table
-in previous question then report the name of the note. Otherwise, report that the frequency
-does not correspond to a known note. In this exercise, you only need to consider the notes 
-listed in the table. There is no need to consider notes from other octaves.
+Now do Exercise 45 in reverse. Read a frequency. If it is within 1 Hz of a note in the table,
+print the name of that note. If not, say that it doesn't match a known note. Only these seven
+notes count, so the other octaves can be ignored.
 
- Note            Frequency (Hz)
-
-    C4                  261.63
-    D4                  293.66
-    E4                  329.63
-    F4                  349.23
-    G4                  392.00
-    A4                  440.00
-    B4                  493.88
+    Note   Frequency (Hz)
+    ----   --------------
+    C4     261.63
+    D4     293.66
+    E4     329.63
+    F4     349.23
+    G4     392.00
+    A4     440.00
+    B4     493.88
 
 """
 
 user_freq = float(input("Enter the frequency of any note: "))
-user_freq1 = round(user_freq,0)
 
-if user_freq1 > 494:
+if user_freq > 494.88:
     print("No corresponding middle note found!")
-    
-elif user_freq1 in range(492,495):
+
+elif user_freq >= 492.88 and user_freq <= 494.88:
     print("Frequency {} Hz has the corresponding note: B4".format(user_freq))
-    
-elif user_freq1 in range(439,442):
+
+elif user_freq >= 439.00 and user_freq <= 441.00:
     print("Frequency {} Hz has the corresponding note: A4".format(user_freq))
-    
-elif user_freq1 in range(391,394):
+
+elif user_freq >= 391.00 and user_freq <= 393.00:
     print("Frequency {} Hz has the corresponding note: G4".format(user_freq))
-    
-elif user_freq1 in range(348,351):
+
+elif user_freq >= 348.23 and user_freq <= 350.23:
     print("Frequency {} Hz has the corresponding note: F4".format(user_freq))
-    
-elif user_freq1 in range(328,331):
+
+elif user_freq >= 328.63 and user_freq <= 330.63:
     print("Frequency {} Hz has the corresponding note: E4".format(user_freq))
-    
-elif user_freq1 in range(292,295):
+
+elif user_freq >= 292.66 and user_freq <= 294.66:
     print("Frequency {} Hz has the corresponding note: D4".format(user_freq))
-    
-elif user_freq1 in range(260,263):
+
+elif user_freq >= 260.63 and user_freq <= 262.63:
     print("Frequency {} Hz has the corresponding note: C4".format(user_freq))
-    
+
 else:
     print("No corresponding middle note found!")
-
-    
-

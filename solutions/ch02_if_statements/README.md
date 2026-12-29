@@ -1,11 +1,16 @@
-The programming constructs that you used to solve the exercises in the previous
-chapter will continue to be useful as you tackle these problems. In addition, the
-exercises in this chapter will require you to use decision making constructs so that
-your programs can handle a variety of different situations that might arise. You should
-expect to use some or all of these Python features when completing these problems:
+# Chapter 2: Decision-Making
 
-- Make a decision with an if statement
-- Select one of two alternatives with an if-else statement
-- Select from one of several alternatives by using an if-elif or if-elif-else statement
-- Construct a complex condition for an if statement that includes the Boolean operators and, or and not
-- Nest an if statement within the body of another if statement
+Solutions to Exercises 38 to 68 of *The Python Workbook* (third edition).
+
+## Topics
+
+These exercises use the following concepts:
+
+- making a decision with an `if` statement
+- choosing between two options with `if` and `else`
+- choosing between several options with `if`, `elif` and `else`
+- comparing values with `==`, `!=`, `<`, `<=`, `>` and `>=`
+- combining conditions with `and`, `or` and `not`
+- putting one `if` statement inside another
+
+The [Chapter 2 notebook](../../notebooks/ch02_if_statements.ipynb) shows each solution with an example run, and a few of them rewritten the way I would do it in 2026.

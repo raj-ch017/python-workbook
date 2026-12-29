@@ -1,15 +1,14 @@
-# author: @raj-ch017
-
 """
-Exercise 44: Name That Triangle
 
-A triangle can be classified based on the lengths of its side as equilateral, isosceles or 
-scalene. All 3 sides of an equilateral triangle have the same length. An isosceles triangle 
-has two sides that are the same length, and a third side that is a different length.
-If all the sides have different lengths, then the triangle is a scalene.
+Exercise 44: Classifying Triangles
 
-Write a program that reads the length of 3 sides of a triangle from the user. Display a 
-message indicating the type of the triangle.
+Triangles can be sorted into three types by the lengths of their sides:
+
+- equilateral: all three sides are equal
+- isosceles: exactly two sides are equal
+- scalene: all three sides are different
+
+Read the lengths of the three sides, and print the type of the triangle.
 
 """
 
@@ -23,5 +22,3 @@ elif sideA == sideB or sideA == sideC or sideB == sideC:
     print("The triangle is: Isosceles")
 else:
     print("The triangle is: Scalene")
-
-    
