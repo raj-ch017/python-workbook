@@ -5,12 +5,12 @@ My worked solutions to the exercises in *The Python Workbook* by Ben Stephenson 
 ## Progress
 
 <!-- progress:start -->
-**118 of 212 exercises solved (55%)**
+**122 of 212 exercises solved (57%)**
 
 | # | Chapter | Progress | Solved | Status |
 |--:|---|---|--:|---|
 | 1 | [Introduction to Programming](solutions/ch01_introduction) | `████████████████████` | 37 / 37 | ✅ done |
-| 2 | [If Statements](solutions/ch02_if_statements) | `█████████████████░░░` | 27 / 31 | 4 left |
+| 2 | [If Statements](solutions/ch02_if_statements) | `████████████████████` | 31 / 31 | ✅ done |
 | 3 | [Loops](solutions/ch03_loops) | `███████████████░░░░░` | 20 / 26 | 6 left |
 | 4 | [Functions](solutions/ch04_functions) | `███████████░░░░░░░░░` | 16 / 28 | 12 left |
 | 5 | [Lists](solutions/ch05_lists) | `████████░░░░░░░░░░░░` | 12 / 30 | 18 left |
@@ -21,7 +21,6 @@ My worked solutions to the exercises in *The Python Workbook* by Ben Stephenson 
 <details>
 <summary>Exercises still to do</summary>
 
-- **If Statements:** 49, 55, 65, 68
 - **Loops:** 78, 79, 85, 86, 91, 94
 - **Functions:** 97, 100, 103, 104, 105, 112, 117, 118, 119, 120, 121, 122
 - **Lists:** 131, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152

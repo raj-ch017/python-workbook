@@ -1,22 +1,20 @@
-# author: @raj-ch017
-
 """
+
 Exercise 48: Date to Holiday Name
 
-Canada has three national holidays which fall on the same dates each year.
+Three of Canada's national holidays are on the same date every year:
 
-    Holiday             Date
+    Date          Holiday
+    -----------   --------------
+    January 1     New Year's Day
+    July 1        Canada Day
+    December 25   Christmas Day
 
-    New Year's Day      Jan 1
-    Canada Day          July 1
-    Christmas Day       Dec 25
-
-Write a program that reads a month and day from the user. If the month and day match one of 
-the holidays listed previously then your program should display the holiday's name.
-Otherwise your program should indicate that the entered month and day do not correspond
-to a fixed-date holiday.
+Read a month and a day. If they match one of these holidays, print its name. Otherwise, say
+that the date is not a fixed-date holiday.
 
 """
+
 holiday1 = "January 1"
 holiday2 = "July 1"
 holiday3 = "December 25"
@@ -37,5 +35,3 @@ elif user_in == holiday3:
     print("It's Christmas Day on {}".format(user_in))
 else:
     print("{} does not correspond with a holiday.".format(user_in))
-
-    

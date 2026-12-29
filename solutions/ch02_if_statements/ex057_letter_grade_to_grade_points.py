@@ -1,40 +1,26 @@
-# author: @raj-ch017
-
 """
-Execise 57: Letter Grade to Grade Points
 
-At a particular university, letter grades are mapped to grade points in the following manner:
+Exercise 57: Letter Grade to Grade Points
 
-    Letter          Grade Points
-----------------------------------
-    A+                  4.0
-----------------------------------
-    A                   4.0
-----------------------------------
-    A-                  3.7
-----------------------------------
-    B+                  3.3
-----------------------------------
-    B                   3.0
-----------------------------------
-    B-                  2.7
-----------------------------------
-    C+                  2.3
-----------------------------------
-    C                   2.0
-----------------------------------
-    C-                  1.7
-----------------------------------
-    D+                  1.3
-----------------------------------
-    D                   1.0
-----------------------------------
-    F                   0
-----------------------------------
+A university turns letter grades into grade points like this:
 
-Write a program that begins by reading a letter grade from the user. Then your program should
-compute and display the equivalent number of grade points. Ensure that your program generates
-an appropriate error message if the user enters an invalid letter grade.
+    Letter   Grade points
+    ------   ------------
+    A+       4.0
+    A        4.0
+    A-       3.7
+    B+       3.3
+    B        3.0
+    B-       2.7
+    C+       2.3
+    C        2.0
+    C-       1.7
+    D+       1.3
+    D        1.0
+    F        0
+
+Read a letter grade and print its grade points. If the grade isn't in the table, print an
+error message.
 
 """
 
@@ -78,5 +64,3 @@ elif user_in == "F":
 
 else:
     print("Invalid letter grade entered!")
-
-    

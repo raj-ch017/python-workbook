@@ -1,37 +1,25 @@
-# author: @raj-ch017
-
-"""
-Exercise 50: What color is that square?
-
-Positions on a chess board are identified by a letter and a number. The letter identifies the
-column while the number identifies the row.
-
-Write a program that reads a position from the user. Use an if statement to determine if the 
-column begins with a black square or a white square. Then use modular arithmetic to report the 
-color of the square in that row. 
-
-For example, if the user enters "a1" then your program should report that the square is black.
-If the user enters "d5" then your program should report that the square is white. Your program
-may assume that a valid position will always be entered. It does not need to perform any error
-checking.
-
 """
 
-black_starters = ['a','c','e','g']
+Exercise 50: What Color is that Square?
+
+Each square on a chessboard is named with a letter for its column (a to h) and a number for
+its row (1 to 8). The square a1 is black, and the colours alternate from there in both
+directions.
+
+Read the name of a square and print its colour. Use an if statement to find out which colour
+the column starts with, then the remainder operator to find the colour in that row. For
+example, a1 is black and d5 is white. You can assume that the square is a valid one.
+
+"""
 
 user_in = input("Enter a position on the chessboard: ")
-col_in = user_in[0]
-row_in = int(user_in[-1])
+col_value = user_in[0]
+row_value = user_in[1:]
 
-if col_in in black_starters:
-    if row_in % 2 == 0:
-        print("Square is white.")
-    else:
-        print("Square is black.")
+if (col_value in "aceg" and row_value in "1357") or (col_value in "bdfh" and row_value in "2468"):
+
+    print(f"Position {user_in} is black")
+
 else:
-    if row_in % 2 == 0:
-        print("Square is black.")
-    else:
-        print("Square is white.")
 
-
+    print(f"Position {user_in} is white")

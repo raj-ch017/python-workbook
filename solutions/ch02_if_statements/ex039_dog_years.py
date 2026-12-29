@@ -1,37 +1,23 @@
-# author: @raj-ch017
-
 """
+
 Exercise 39: Dog Years
 
-It is commonly said that one human year is equivalent to 7 dog years. However, this simple 
-conversion fails to recognize that dogs reach adulthood in approximately two years. As a 
-result, some people believe that it is better to count each of the first two human years as 
-10.5 dog years, and then count each additional human year as 4 dog years.
+People often say that one human year equals seven dog years, but dogs grow up much faster
+than that at first. A better estimate counts 10.5 dog years for each of the first two human
+years, and 4 dog years for every human year after that.
 
-Write a program that implements the conversion from human to dog years described in the 
-previous paragraph. Ensure that your program works correctly for conversions of less than
-two human years and for conversions of two or more human years.
-Your program should display an appropriate error message if the user enters a negative number.
+Read a number of human years and print it in dog years using the better estimate. Make sure
+it works both below and above two years, and print an error message for a negative number.
 
 """
 
-year = int(input("Enter human years: "))
+years = float(input("Enter human years: "))
 
+if years < 0:
+    print("The number of years can't be negative.")
 
-if year > 2:
-    diff = year - 2
-    year1 = diff * 4
-    total_years = year1 + 10.5
-    print("Equivalent Dog years: {}".format(total_years))
-elif year <= 2 and year >= 0:
-    if year == 2:
-        total_years = 10.5
-        print("Equivalent Dog Years: {}".format(total_years))
-    elif year == 1:
-        total_years = 5.25
-        print("Equivalent Dog Years: {}".format(total_years))
-    elif year == 0:
-        total_years = 0
-        print("Equivalent Dog Years: {}".format(total_years))
+elif years <= 2:
+    print(f"Equivalent dog years: {years * 10.5}")
+
 else:
-    print("Invalid input!")
+    print(f"Equivalent dog years: {21 + (years - 2) * 4}")

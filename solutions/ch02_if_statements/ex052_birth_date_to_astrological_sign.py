@@ -1,121 +1,121 @@
-# author: @raj-ch017
-
 """
+
 Exercise 52: Birth Date to Astrological Sign
 
-The horoscopes commonly reported in the newspapers use the position of the sun at the time 
-of one's birth to try and predict the future. This system of astrology divides the year into
-twelve zodiac signs, as outlined in the table below:
+Horoscopes are based on the position of the sun on the day a person was born. The year is
+divided into twelve signs:
 
-        Zodiac Sign             Date range
-    --------------------------------------------
-        Capricorn               Dec 22 - Jan 19
-    --------------------------------------------
-        Aquarius                Jan 20 - Feb 18
-    --------------------------------------------
-        Pisces                  Feb 19 - Mar 20
-    --------------------------------------------
-        Aries                   Mar 21 - Apr 19
-    --------------------------------------------
-        Taurus                  Apr 20 - May 20
-    --------------------------------------------
-        Gemini                  May 21 - June 20
-    --------------------------------------------
-        Cancer                  June 21 - Jul 22
-    --------------------------------------------
-        Leo                     Jul 23 - Aug 22
-    --------------------------------------------
-        Virgo                   Aug 23 - Sep 22
-    --------------------------------------------
-        Libra                   Sep 23 - Oct 22
-    --------------------------------------------
-        Scorpio                 Oct 23 - Nov 21
-    --------------------------------------------
-        Sagittarius             Nov 22 - Dec 21
-    --------------------------------------------
+    Sign          From           To
+    -----------   ------------   ------------
+    Capricorn     December 22    January 19
+    Aquarius      January 20     February 18
+    Pisces        February 19    March 20
+    Aries         March 21       April 19
+    Taurus        April 20       May 20
+    Gemini        May 21         June 20
+    Cancer        June 21        July 22
+    Leo           July 23        August 22
+    Virgo         August 23      September 22
+    Libra         September 23   October 22
+    Scorpio       October 23     November 21
+    Sagittarius   November 22    December 21
 
-Write a program that asks the user to enter his or her birthday and day of birth. Then your
-program should report the user's zodiac sign as a part of an appropriate output message.
+Read the month and the day of the user's birth, and print a message with their sign.
 
 """
 
-user_month = input("Enter the month of birthday: ")
-user_day = int(input("Enter the day of birhtday: "))
+user_month = input("Enter the month of birthday: ").title()
+user_day = int(input("Enter the day of birthday: "))
 
 out_str = user_month + " " + str(user_day)
+zodiac = ""
 
 if user_month == "January":
+
     if user_day <= 19:
-        print("Zodiac sign for {} is Capricorn!".format(out_str))
+        zodiac = "Capricorn"
     else:
-        print("Zodiac sign for {} is Aquarius!".format(out_str))
+        zodiac = "Aquarius"
 
 elif user_month == "February":
+
     if user_day <= 18:
-        print("Zodiac sign for {} is Aquarius!".format(out_str))
+        zodiac = "Aquarius"
     else:
-        print("Zodiac sign for {} is Pisces!".format(out_str))
+        zodiac = "Pisces"
 
 elif user_month == "March":
+
     if user_day <= 20:
-        print("Zodiac sign for {} is Pisces!".format(out_str))
+        zodiac = "Pisces"
     else:
-        print("Zodiac sign for {} is Aries!".format(out_str))
+        zodiac = "Aries"
 
 elif user_month == "April":
+
     if user_day <= 19:
-        print("Zodiac sign for {} is Aries!".format(out_str))
+        zodiac = "Aries"
     else:
-        print("Zodiac sign for {} is Taurus!".format(out_str))
+        zodiac = "Taurus"
 
 elif user_month == "May":
+
     if user_day <= 20:
-        print("Zodiac sign for {} is Taurus!".format(out_str))
+        zodiac = "Taurus"
     else:
-        print("Zodiac sign for {} is Gemini!".format(out_str))
+        zodiac = "Gemini"
 
 elif user_month == "June":
+
     if user_day <= 20:
-        print("Zodiac sign for {} is Gemini!".format(out_str))
+        zodiac = "Gemini"
     else:
-        print("Zodiac sign for {} is Cancer!".format(out_str))
+        zodiac = "Cancer"
 
 elif user_month == "July":
+
     if user_day <= 22:
-        print("Zodiac sign for {} is Cancer!".format(out_str))
+        zodiac = "Cancer"
     else:
-        print("Zodiac sign for {} is Leo!".format(out_str))
+        zodiac = "Leo"
 
 elif user_month == "August":
+
     if user_day <= 22:
-        print("Zodiac sign for {} is Leo!".format(out_str))
+        zodiac = "Leo"
     else:
-        print("Zodiac sign for {} is Virgo!".format(out_str))
+        zodiac = "Virgo"
 
 elif user_month == "September":
+
     if user_day <= 22:
-        print("Zodiac sign for {} is Virgo!".format(out_str))
+        zodiac = "Virgo"
     else:
-        print("Zodiac sign for {} is Libra!".format(out_str))
+        zodiac = "Libra"
 
 elif user_month == "October":
+
     if user_day <= 22:
-        print("Zodiac sign for {} is Libra!".format(out_str))
+        zodiac = "Libra"
     else:
-        print("Zodiac sign for {} is Scorpio!".format(out_str))
+        zodiac = "Scorpio"
 
 elif user_month == "November":
+
     if user_day <= 21:
-        print("Zodiac sign for {} is Scorpio!".format(out_str))
+        zodiac = "Scorpio"
     else:
-        print("Zodiac sign for {} is Sagittarius!".format(out_str))
+        zodiac = "Sagittarius"
 
 elif user_month == "December":
+
     if user_day <= 21:
-        print("Zodiac sign for {} is Sagittarius!".format(out_str))
+        zodiac = "Sagittarius"
     else:
-        print("Zodiac sign for {} is Capricorn!".format(out_str))
+        zodiac = "Capricorn"
 
 else:
     print("Invalid date entered!")
 
+if zodiac != "":
+    print(f"The date {out_str} has {zodiac} as its zodiac sign!")

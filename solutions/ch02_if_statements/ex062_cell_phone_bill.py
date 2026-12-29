@@ -1,47 +1,40 @@
-# author: @raj-ch017
-
 """
+
 Exercise 62: Cell Phone Bill
 
-A particular cell phone plan includes 50 mins of air time and 50 text messages for $15 a month.
-Each additional minute of air time costs $0.25, while additional text messages cost $0.15 each.
-All cell phone bills include an additional charge to $0.44 to support 911 call centres,
-and the entire bill (including 911 charge) is subject to 5% sales tax.
+A phone plan costs $15.00 a month, with 50 minutes and 50 text messages included. Each extra
+minute costs $0.25 and each extra message costs $0.15. Every bill also has a $0.44 fee that
+supports 911 call centers. A 5% sales tax is added to the entire bill, including that fee.
 
-Write a program that reads the number of minutes and text messages used in a month from
-the user. Display the base charge, additional minutes charge (if any), additional text
-charge (if any), the 911 fee, tax and total bill amount. Only display the additional 
-minute and text message charges if the user incurred costs in these categories. Ensure
-that all of the charges are displayed using 2 decimal places.
+Read the number of minutes and messages used in a month. Print the base charge, the charge
+for extra minutes, the charge for extra messages, the 911 fee, the tax, and the total. Leave
+out the two lines for extras when there are none. Show every amount with two decimal places.
 
 """
 
-tax = 0.05
-call_centre = 0.44
+minutes = int(input("Enter the number of minutes used: "))
+texts = int(input("Enter the number of text messages used: "))
 
-user_min = int(input("Enter the number of minutes used: "))
-user_text = int(input("Enter the number of text messages used: "))
+base = 15.00
+fee_911 = 0.44
+extra_minutes = 0
+extra_texts = 0
 
-print("50 mins air times - 50 text messages: $15")
+if minutes > 50:
+    extra_minutes = (minutes - 50) * 0.25
+if texts > 50:
+    extra_texts = (texts - 50) * 0.15
 
-if user_min >= 50 or user_text >= 50:
-    extra_min = user_min - 50
-    cost_extra_min = 0.25 * extra_min
-    if extra_min != 0:
-        print("Additional minute of air time = $0.25")
-        print("You had {} mins of additional airtime.".format(extra_min))
-        print("Total air time cost: ${}".format(round(cost_extra_min,2)))
-    
-    extra_text = user_text - 50
-    cost_extra_text = 0.15 * extra_text
-    if extra_text != 0:
-        print("Additional text messages cost $0.15")
-        print("You had {} additional texts".format(extra_text))
-        print("Total text cost: ${}".format(round(cost_extra_text,2)))
+subtotal = base + extra_minutes + extra_texts + fee_911
+tax = subtotal * 0.05
 
-    print("Charge for 911 call: $0.44")
+print(f"Base charge:    ${base:.2f}")
 
-    total = 15 + call_centre + cost_extra_min + cost_extra_text
-    print("5% tax is charge on: ${}".format(round(total,2)))
-    final_total = total + (tax * total)
-    print("Your final total is: ${}".format(round(final_total,2)))
+if extra_minutes > 0:
+    print(f"Extra minutes:  ${extra_minutes:.2f}")
+if extra_texts > 0:
+    print(f"Extra messages: ${extra_texts:.2f}")
+
+print(f"911 fee:        ${fee_911:.2f}")
+print(f"Tax:            ${tax:.2f}")
+print(f"Total:          ${subtotal + tax:.2f}")

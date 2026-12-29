@@ -1,42 +1,26 @@
-# author: @raj-ch017
-
 """
+
 Exercise 53: Chinese Zodiac
 
-The Chinese Zodiac assigns animals to years in a 12 year cycle. One 12 year cycle is shown in
-the table below. The pattern repeats from there, with 2012 being another year of the dragon,
-and 1999 being another year of the hare.
+The Chinese zodiac gives each year an animal, in a cycle that repeats every 12 years:
 
-    Year            Animal
--------------------------------
-    2000            Dragon[0]
--------------------------------
-    2001            Snake[1]
--------------------------------
-    2002            Horse[2]
--------------------------------
-    2003            Sheep[3]
--------------------------------
-    2004            Monkey[4]
--------------------------------
-    2005            Rooster[5]
--------------------------------
-    2006            Dog[6]
--------------------------------
-    2007            Pig[7]
--------------------------------
-    2008            Rat[8]
--------------------------------
-    2009            Ox[9]
--------------------------------
-    2010            Tiger[10]
--------------------------------
-    2011            Hare[11]
--------------------------------
+    Year   Animal
+    ----   -------
+    2024   Dragon
+    2025   Snake
+    2026   Horse
+    2027   Sheep
+    2028   Monkey
+    2029   Rooster
+    2030   Dog
+    2031   Pig
+    2032   Rat
+    2033   Ox
+    2034   Tiger
+    2035   Hare
 
-Write a program that reads a year from the user and displays the animal associated with that year.
-Your program should work correctly for any year greater than or equal to zero, not just the
-ones listed in the table.
+So 2036 is a year of the dragon again, and 2023 was a year of the hare. Read a year and print
+its animal. The program should work for any year from 0 onwards, not only those in the table.
 
 """
 
@@ -81,5 +65,3 @@ elif val == 10:
     
 elif val == 11:
     print("Year {} has zodiac Sheep!".format(user_year))
-
-    

@@ -1,35 +1,23 @@
-# author: @raj-ch017
-
 """
+
 Exercise 54: Richter Scale
 
-The following table contains earthquake magnitude ranges on the Richter scale and their
-descriptors:
+Earthquakes are described by their magnitude on the Richter scale:
 
-        Magnitude               Descriptor
-    ----------------------------------------
-        < 2.0                   Micro
-    ---------------------------------------
-        2 - < 3                 Very minor
-    ---------------------------------------
-        3 - < 4                 Minor
-    ---------------------------------------
-        4 - < 5                 Light
-    ---------------------------------------
-        5 - < 6                 Moderate
-    ---------------------------------------
-        6 - < 7                 Strong
-    --------------------------------------
-        7 - < 8                 Major
-    --------------------------------------
-        8 - < 10                Great
-    --------------------------------------
-        > 10                    Meteoric
-    --------------------------------------
+    Magnitude       Description
+    -------------   -----------
+    Below 2         Micro
+    2 to below 3    Very minor
+    3 to below 4    Minor
+    4 to below 5    Light
+    5 to below 6    Moderate
+    6 to below 7    Strong
+    7 to below 8    Major
+    8 to below 10   Great
+    10 or more      Meteoric
 
-Write a program that reads a magnitude from the user and dsiplays the appropriate descriptor
-as a part of a meaningful message. For example, if the user enters 5.5, then your program 
-should indicate that a magnitude 5.5 earthquake is considered to be a moderate earthquake.
+Read a magnitude, and print a message with its description. For example, 5.5 is a moderate
+earthquake.
 
 """
 
